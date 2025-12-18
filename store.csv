@@ -1,0 +1,5 @@
+store_id,retailer_id,store_name,address,open_hours,contact_info
+101,1,FreshMart Oakland,"123 Oakland Ave","8am-10pm","412-111-1111"
+102,1,FreshMart Downtown,"55 Grant St","7am-11pm","412-222-2222"
+201,2,QuickGrocer Shadyside,"800 Walnut St","8am-9pm","412-333-3333"
+202,2,QuickGrocer Squirrel Hill,"22 Murray Ave","7am-10pm","412-444-4444"

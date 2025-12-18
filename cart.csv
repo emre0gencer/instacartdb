@@ -1,0 +1,4 @@
+cart_id,customer_id,is_active
+1,1,true
+2,2,true
+3,3,true

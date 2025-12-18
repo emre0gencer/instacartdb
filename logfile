@@ -1,0 +1,76 @@
+2025-12-08 01:59:06.330 EST [31036] LOG:  starting PostgreSQL 17.2 on x86_64-windows, compiled by msvc-19.29.30154, 64-bit
+2025-12-08 01:59:06.333 EST [31036] LOG:  listening on IPv6 address "::1", port 5432
+2025-12-08 01:59:06.333 EST [31036] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-12-08 01:59:06.378 EST [29704] LOG:  database system was shut down at 2025-12-08 01:58:49 EST
+2025-12-08 01:59:06.405 EST [31036] LOG:  database system is ready to accept connections
+2025-12-08 01:59:34.641 EST [11932] ERROR:  canceling statement due to user request
+2025-12-08 01:59:34.642 EST [31036] LOG:  received fast shutdown request
+2025-12-08 01:59:34.656 EST [31036] LOG:  aborting any active transactions
+2025-12-08 01:59:34.656 EST [31036] LOG:  background worker "logical replication launcher" (PID 11932) exited with exit code 1
+2025-12-08 01:59:34.661 EST [9876] LOG:  shutting down
+2025-12-08 01:59:34.662 EST [9876] LOG:  checkpoint starting: shutdown immediate
+2025-12-08 01:59:34.688 EST [9876] LOG:  checkpoint complete: wrote 6 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.004 s, sync=0.011 s, total=0.028 s; sync files=5, longest=0.003 s, average=0.003 s; distance=3 kB, estimate=3 kB; lsn=0/15BF048, redo lsn=0/15BF048
+2025-12-08 01:59:34.695 EST [31036] LOG:  database system is shut down
+2025-12-08 02:00:11.452 EST [39448] LOG:  starting PostgreSQL 17.2 on x86_64-windows, compiled by msvc-19.29.30154, 64-bit
+2025-12-08 02:00:11.455 EST [39448] LOG:  listening on IPv6 address "::1", port 5432
+2025-12-08 02:00:11.455 EST [39448] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-12-08 02:00:11.499 EST [41800] LOG:  database system was shut down at 2025-12-08 01:59:34 EST
+2025-12-08 02:00:11.524 EST [39448] LOG:  database system is ready to accept connections
+2025-12-08 02:00:26.220 EST [31900] ERROR:  relation "store" does not exist
+2025-12-08 02:00:26.220 EST [31900] STATEMENT:  COPY  store FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:00:26.234 EST [31900] ERROR:  relation "item" does not exist
+2025-12-08 02:00:26.234 EST [31900] STATEMENT:  COPY  item FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:00:26.236 EST [31900] ERROR:  relation "inventory" does not exist
+2025-12-08 02:00:26.236 EST [31900] STATEMENT:  COPY  inventory FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:02:48.070 EST [13508] ERROR:  relation "retailer" does not exist at character 15
+2025-12-08 02:02:48.070 EST [13508] STATEMENT:  SELECT * FROM Retailer;
+2025-12-08 02:02:48.076 EST [13508] ERROR:  relation "store" does not exist at character 15
+2025-12-08 02:02:48.076 EST [13508] STATEMENT:  SELECT * FROM Store;
+2025-12-08 02:02:48.083 EST [13508] ERROR:  relation "customer" does not exist at character 15
+2025-12-08 02:02:48.083 EST [13508] STATEMENT:  SELECT * FROM Customer;
+2025-12-08 02:02:48.089 EST [13508] ERROR:  relation "item" does not exist at character 15
+2025-12-08 02:02:48.089 EST [13508] STATEMENT:  SELECT * FROM Item;
+2025-12-08 02:02:48.096 EST [13508] ERROR:  relation "inventory" does not exist at character 15
+2025-12-08 02:02:48.096 EST [13508] STATEMENT:  SELECT * FROM Inventory;
+2025-12-08 02:02:48.102 EST [13508] ERROR:  relation "orders" does not exist at character 15
+2025-12-08 02:02:48.102 EST [13508] STATEMENT:  SELECT * FROM Orders;
+2025-12-08 02:02:48.108 EST [13508] ERROR:  relation "shopper" does not exist at character 15
+2025-12-08 02:02:48.108 EST [13508] STATEMENT:  SELECT * FROM Shopper;
+2025-12-08 02:02:48.114 EST [13508] ERROR:  relation "batch" does not exist at character 15
+2025-12-08 02:02:48.114 EST [13508] STATEMENT:  SELECT * FROM Batch;
+2025-12-08 02:02:48.121 EST [13508] ERROR:  relation "earnings" does not exist at character 15
+2025-12-08 02:02:48.121 EST [13508] STATEMENT:  SELECT * FROM Earnings;
+2025-12-08 02:02:48.127 EST [13508] ERROR:  relation "cart" does not exist at character 15
+2025-12-08 02:02:48.127 EST [13508] STATEMENT:  SELECT * FROM Cart;
+2025-12-08 02:02:48.133 EST [13508] ERROR:  relation "cartitem" does not exist at character 15
+2025-12-08 02:02:48.133 EST [13508] STATEMENT:  SELECT * FROM CartItem;
+2025-12-08 02:04:10.289 EST [42412] LOG:  checkpoint starting: immediate force wait
+2025-12-08 02:04:10.335 EST [42412] LOG:  checkpoint complete: wrote 44 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.006 s, sync=0.029 s, total=0.047 s; sync files=14, longest=0.003 s, average=0.003 s; distance=4776 kB, estimate=4776 kB; lsn=0/1A69108, redo lsn=0/1A690B0
+2025-12-08 02:04:10.597 EST [25936] ERROR:  relation "store" does not exist
+2025-12-08 02:04:10.597 EST [25936] STATEMENT:  COPY  store FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:04:10.600 EST [25936] ERROR:  relation "item" does not exist
+2025-12-08 02:04:10.600 EST [25936] STATEMENT:  COPY  item FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:04:10.602 EST [25936] ERROR:  relation "inventory" does not exist
+2025-12-08 02:04:10.602 EST [25936] STATEMENT:  COPY  inventory FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.626 EST [42412] LOG:  checkpoint starting: immediate force wait
+2025-12-08 02:08:29.680 EST [42412] LOG:  checkpoint complete: wrote 7 buffers (0.0%); 1 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.014 s, total=0.055 s; sync files=7, longest=0.003 s, average=0.002 s; distance=4571 kB, estimate=4755 kB; lsn=0/1EE00B0, redo lsn=0/1EE0058
+2025-12-08 02:08:29.942 EST [13296] ERROR:  relation "retailer" does not exist
+2025-12-08 02:08:29.942 EST [13296] STATEMENT:  COPY  retailer FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.944 EST [13296] ERROR:  relation "store" does not exist
+2025-12-08 02:08:29.944 EST [13296] STATEMENT:  COPY  store FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.945 EST [13296] ERROR:  relation "customer" does not exist
+2025-12-08 02:08:29.945 EST [13296] STATEMENT:  COPY  customer FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.947 EST [13296] ERROR:  relation "item" does not exist
+2025-12-08 02:08:29.947 EST [13296] STATEMENT:  COPY  item FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.949 EST [13296] ERROR:  relation "inventory" does not exist
+2025-12-08 02:08:29.949 EST [13296] STATEMENT:  COPY  inventory FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.950 EST [13296] ERROR:  relation "orders" does not exist
+2025-12-08 02:08:29.950 EST [13296] STATEMENT:  COPY  orders FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.955 EST [13296] ERROR:  relation "batch" does not exist
+2025-12-08 02:08:29.955 EST [13296] STATEMENT:  COPY  batch FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.957 EST [13296] ERROR:  relation "earnings" does not exist
+2025-12-08 02:08:29.957 EST [13296] STATEMENT:  COPY  earnings FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.959 EST [13296] ERROR:  relation "cart" does not exist
+2025-12-08 02:08:29.959 EST [13296] STATEMENT:  COPY  cart FROM STDIN DELIMITER ',' CSV HEADER;
+2025-12-08 02:08:29.961 EST [13296] ERROR:  relation "cartitem" does not exist
+2025-12-08 02:08:29.961 EST [13296] STATEMENT:  COPY  cartitem FROM STDIN DELIMITER ',' CSV HEADER;

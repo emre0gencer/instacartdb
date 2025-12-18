@@ -1,0 +1,9 @@
+item_id,item_name,description,category,base_price
+1,Milk,"1 gallon whole milk","Dairy",4
+2,Eggs,"12-count large eggs","Dairy",3
+3,Banana,"Fresh bananas per lb","Produce",1
+4,Chicken Breast,"Boneless skinless chicken","Meat",6
+5,Bread,"Whole wheat loaf","Bakery",2
+6,Olive Oil,"Extra virgin 1L","Pantry",10
+7,Pasta,"Dry spaghetti 1lb","Pantry",2
+8,Apples,"Gala apples per lb","Produce",2
